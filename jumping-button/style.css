@@ -6,3 +6,12 @@
     background-color: gray;
     transform: translate(-50%, -50%);
 }
+
+.button.move{
+    margin-left:50px;
+}
+
+.right-button {
+    position: relative;
+    float: right;
+}
